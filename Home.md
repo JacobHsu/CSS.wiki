@@ -20,3 +20,4 @@ blur模糊
 drop-shadow下拉陰影  
 
 `sepia()`, which gives the image a de-saturated orange-yellow tint
+`saturate()` filter to increase the saturation of every pixel.
