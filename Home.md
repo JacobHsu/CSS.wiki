@@ -19,4 +19,4 @@ contrast對比
 blur模糊  
 drop-shadow下拉陰影  
 
-_sepia()_, which gives the image a de-saturated orange-yellow tint
+`sepia()`, which gives the image a de-saturated orange-yellow tint
