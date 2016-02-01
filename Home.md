@@ -26,4 +26,4 @@ drop-shadow下拉陰影
 Samples
 ---
 
-(http://dabblet.com/gist/83b4d6bc907aa5ab576a)[folded-corner]
+[folded-corner] (http://dabblet.com/gist/83b4d6bc907aa5ab576a)
