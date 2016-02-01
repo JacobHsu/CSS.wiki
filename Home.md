@@ -21,3 +21,9 @@ drop-shadow下拉陰影
 
 `sepia()`, which gives the image a de-saturated orange-yellow tint  
 `saturate()` filter to increase the saturation of every pixel.  
+
+
+Samples
+---
+
+[http://dabblet.com/gist/83b4d6bc907aa5ab576a] (folded-corner)
