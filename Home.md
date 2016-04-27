@@ -1,4 +1,4 @@
-Welcome to the CSS wiki!
+![ CSS box model](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/box-model.svg)
 
 Dev Tools
 ---
