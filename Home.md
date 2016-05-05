@@ -1,5 +1,5 @@
 ![ CSS box model](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/box-model.svg)
-
+![ block vs inline](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/block-inline.svg)
 Dev Tools
 ---
 
