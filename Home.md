@@ -28,3 +28,7 @@ Samples
 
 [folded-corner] (http://dabblet.com/gist/83b4d6bc907aa5ab576a)  
 [folded-corner-realistic] (http://dabblet.com/gist/bc32dc20adea2261c731)  
+
+
+內邊距值 `padding`  
+右外邊距 `margin-right`  
