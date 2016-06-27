@@ -1,4 +1,10 @@
-![ CSS box model](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/box-model.svg)
+![ CSS box model](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/box-model.svg)  
+
+盒子模型  
+邊框(border)  
+外邊距(margin)  
+內邊距(padding)  
+盒子內容(content)  
 ![ block vs inline](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/block-inline.svg)
 Dev Tools
 ---
