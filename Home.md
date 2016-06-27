@@ -6,7 +6,9 @@
 內邊距(padding)  
 盒子內容(content) 
 
-從第一層到第五層依次為：`border、content+padding、background-image、background-color、margin`   
+從第一層到第五層依次為：`border、content+padding、background-image、background-color、margin`  
+自動居中一列佈局需要設置 margin 左右值設置為 auto，而且一定要設置width為一個定值  
+`margin:10px auto; width:80%;`  
 ![ block vs inline](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/block-inline.svg)
 Dev Tools
 ---
