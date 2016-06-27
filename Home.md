@@ -4,7 +4,9 @@
 邊框(border)  
 外邊距(margin)  
 內邊距(padding)  
-盒子內容(content)  
+盒子內容(content) 
+
+從第一層到第五層依次為：`border、content+padding、background-image、background-color、margin`   
 ![ block vs inline](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/block-inline.svg)
 Dev Tools
 ---
