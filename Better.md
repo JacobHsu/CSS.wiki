@@ -1,5 +1,3 @@
-width:100%
-
 段落清除浮動
 `p {clear:both}`
 
