@@ -16,5 +16,11 @@ div 塊的高度一般不需要設置 (為了自動拓展)
 
 使用`overflow:hidden;` 
 
+對於父元素的影響清除：
+`width:100%;overflow:hidden;`
+
+對於自己臨近的清除：
+`clear：both;`
+
 `text-indent`  
 文本縮進。控制水平方向的移動。也是結構與表現分離的一種方法。
