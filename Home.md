@@ -10,6 +10,10 @@
 自動居中一列佈局需要設置 margin 左右值設置為 auto，而且一定要設置width為一個定值  
 `margin:10px auto; width:80%;`  
 ![ block vs inline](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/block-inline.svg)
+
+
+當一個元素設置絕對定位，沒有設置寬度時，元素的寬度根據內容進行調節  
+
 Dev Tools
 ---
 
