@@ -14,6 +14,19 @@
 
 當一個元素設置絕對定位，沒有設置寬度時，元素的寬度根據內容進行調節  
 
+橫向兩列佈局
+使用absolute實現橫向兩列佈局
+-常用於一列固定寬度，另一列寬度自適應的情況
+
+margin調整兩個模塊的間距
+```css
+#content {
+ position:absolute;
+ top:0px;
+ margin-left:200px;
+}
+```
+
 Dev Tools
 ---
 
