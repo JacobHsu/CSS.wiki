@@ -1,3 +1,5 @@
+`Selectors` are at the heart of CSS.  
+
 ![ CSS box model](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/box-model.svg)  
 
 盒子模型  
