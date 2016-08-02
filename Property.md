@@ -1,0 +1,1 @@
+[cursor](http://www.w3schools.com/cssref/tryit.asp?filename=trycss_cursor)
