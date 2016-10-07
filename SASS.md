@@ -1,6 +1,6 @@
 SASS Installation
 
-[RubyInstaller](http://railsinstaller.org/en)
+[RubyInstaller](http://rubyinstaller.org/downloads/)
 `ruby -v`
 `gem -v`  
 
