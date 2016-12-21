@@ -1,5 +1,7 @@
-`Selectors` are at the heart of CSS.  
 10步掌握CSS定位: [position static relative absolute float](http://www.see-design.com.tw/i/css_position.html)  
+
+`Selectors` are at the heart of CSS.  
+
 ![ CSS box model](https://s3.amazonaws.com/codecademy-content/courses/make-a-website/img/box-model.svg)  
 
 盒子模型  
