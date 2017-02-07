@@ -10,5 +10,5 @@ transitional sans serif. `Times New Roman, Lora`
 
 Crimson Text is a `humanist` serif font, it is more appropriate for `journalism` or `historical`.  
 Century Gothic is a `geometric` sans-serif font, it is more appropriate for `science` or `architecture`.  
-Trebuchet MS is a `transitional` sans-serif font, it is perfectly suited for the `technology` or `transportation industry`.
+Trebuchet MS is a `transitional` sans-serif font, it is perfectly suited for the `technology` or `transportation industry`.  
 Rockwell is a `egyptian` serif font, it is more appropriate for `marketing` or `promotional`.
