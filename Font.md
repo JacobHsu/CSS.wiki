@@ -13,8 +13,10 @@ Crimson Text is a `humanist` serif font, it is more appropriate for `journalism`
 ### Humanist 
 Humanist sans-serif fonts are best for `educational` and/or `financial` content. 
 
-humanist serif. `Cardo, Crimson Text, Garamond, Palatino` 
 `Cabin, Open Sans` is a `humanist` sans-serif font, it is perfectly suited for the `education` or `finance industry`.
+
+humanist serif. `Cardo, Crimson Text, Garamond, Palatino` 
+
 
 ### transitional 
 `Trebuchet MS, Sans Pro` is a `transitional` sans-serif font, it is perfectly suited for the `technology` or `transportation industry`.  
