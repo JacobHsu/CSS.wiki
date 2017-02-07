@@ -1,0 +1,1 @@
+humanist serif. `Cardo, Crimson Text, Garamond, Palatino`
