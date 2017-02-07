@@ -2,9 +2,7 @@
 這類字體有點像麥克筆寫的，沒有多餘的裝飾。
 > None of the serif fonts work well for educational and/or financial content. Try using a sans-serif.
 
-humanist serif. `Cardo, Crimson Text, Garamond, Palatino` 
-
-humanist serif. sans serif. `Cabin` 
+ 
 
 transitional sans serif. `Times New Roman, Lora`
 
@@ -14,8 +12,9 @@ Crimson Text is a `humanist` serif font, it is more appropriate for `journalism`
 
 ### Humanist 
 Humanist sans-serif fonts are best for `educational` and/or `financial` content. 
-Try `Open Sans , Cabin`.
 
+humanist serif. `Cardo, Crimson Text, Garamond, Palatino` 
+humanist serif. sans serif. `Cabin, Open Sans`
 
 ### transitional 
 `Trebuchet MS, Sans Pro` is a `transitional` sans-serif font, it is perfectly suited for the `technology` or `transportation industry`.  
