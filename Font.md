@@ -1,3 +1,7 @@
+`sans-serif` 的＂sans＂是法文的＂沒有＂的意思，所以sans-serif 就是＂沒有襯線＂的意思，也就是`無襯線`。  
+這類字體有點像麥克筆寫的，沒有多餘的裝飾。
+
+
 humanist serif. `Cardo, Crimson Text, Garamond, Palatino` 
 
 humanist serif. sans serif. `Cabin` 
