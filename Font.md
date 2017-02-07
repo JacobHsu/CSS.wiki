@@ -12,6 +12,9 @@ Crimson Text is a `humanist` serif font, it is more appropriate for `journalism`
 `Century Gothic, Exo ` is a `geometric` sans-serif font, it is more appropriate for `science` or `architecture`.  
 
 
+### Humanist 
+Humanist sans-serif fonts are best for `educational` and/or `financial` content. 
+Try `Open Sans , Cabin`.
 
 
 ### transitional 
