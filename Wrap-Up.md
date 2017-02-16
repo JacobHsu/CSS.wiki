@@ -2,4 +2,4 @@
 [Smashing Magazine](https://www.smashingmagazine.com/) – For Professional Web Designers and Developers.  
 
 [Adobe Kuler](https://color.adobe.com/): Color wheel | Color schemes   
-[WorkWithColor.com](https://www.workwithcolor.com) :: Color Changes the World  
+[WorkWithColor.com](://www.workwithcolor.com) :: Color Changes the World  
