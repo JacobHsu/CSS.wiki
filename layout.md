@@ -9,3 +9,4 @@
 還可以使用 `meta viewport` 讓你的版面配置在行動裝置的瀏覽器上呈現得更完美。  
 
 常使用 `float` 來做流動式的自動排版，你可以選擇 `display: inline-block` 來實作
+新的標準，你需要使用前綴 `-moz-` `-webkit-`  
