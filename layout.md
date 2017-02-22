@@ -4,4 +4,5 @@
 只有套用 `position: static` 的元素屬於「不會被特別定位」的元素，套用 `static` 以外的屬性值都算是「可以被定位」的元素。  
 `float` 可用於實現文繞圖  
 
-「媒體查詢」是完成「響應式設計」最強大的工具。讓我們使用百分比寬度來做版面配置。`@media screen and (min-width:600px) {`
+「媒體查詢(media queries)」是完成「響應式設計（Responsive Design」最強大的工具。
+讓我們使用百分比寬度來做版面配置。`@media screen and (min-width:600px) {`
