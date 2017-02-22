@@ -10,3 +10,4 @@
 
 常使用 `float` 來做流動式的自動排版，你可以選擇 `display: inline-block` 來實作
 新的標準，你需要使用前綴 `-moz-` `-webkit-`  
+使用 `Flexbox` 配置居中的版面  
