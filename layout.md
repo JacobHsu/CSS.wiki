@@ -11,4 +11,6 @@
 常使用 `float` 來做流動式的自動排版，你可以選擇 `display: inline-block` 來實作
 新的標準，你需要使用前綴 `-moz-` `-webkit-`  
 使用 `Flexbox` 配置居中的版面  
-理解`flex display`是使用`Flexbox`的一個開始。  
+
+理解`flex display`是使用`Flexbox`的一個開始。
+`Flex项目`在`Flex容器`内不换行排列。  `nowrap`  
