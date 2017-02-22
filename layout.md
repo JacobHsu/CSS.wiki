@@ -5,4 +5,5 @@
 `float` 可用於實現文繞圖  
 
 「媒體查詢(media queries)」是完成「響應式設計（Responsive Design」最強大的工具。
-讓我們使用百分比寬度來做版面配置。`@media screen and (min-width:600px) {`
+讓我們使用百分比寬度來做版面配置。`@media screen and (min-width:600px) {`  
+還可以使用 `meta viewport` 讓你的版面配置在行動裝置的瀏覽器上呈現得更完美。
