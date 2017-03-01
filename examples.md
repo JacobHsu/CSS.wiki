@@ -1,3 +1,6 @@
+[CSS 限制文本的行数 多出的文字显示成省略号](https://icewing.cc/webkit-line-clamp.html)  
+> max-width 會干擾 width: calc(100% - 150px);
+
 [codyhouse](https://codyhouse.co/)  
 [morphDropdown](https://codyhouse.co/gem/stripe-navigation/)  帶變形動畫特效的下拉導航菜單特效  
 
