@@ -5,3 +5,8 @@
 [Simple Line Icons](http://simplelineicons.com/)  
 
 [Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/)  
+
+
+# slider
+
+[Owl Carousel 2](https://owlcarousel2.github.io/OwlCarousel2/)  
