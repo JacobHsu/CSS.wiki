@@ -2,3 +2,4 @@
 [Animate.css](https://daneden.github.io/animate.css/) Just-add-water CSS animations  
 
 [icomoon](https://icomoon.io/#home)  Pixel Perfect Icon Solutions  
+[Simple Line Icons](http://simplelineicons.com/)  
