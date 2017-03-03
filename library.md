@@ -1,1 +1,2 @@
-[Bttn.css](https://bttn.surge.sh/) 一个css库，使用它可以创建非常漂亮的按钮
+[Bttn.css](https://bttn.surge.sh/) 一个css库，使用它可以创建非常漂亮的按钮  
+[Animate.css](https://daneden.github.io/animate.css/) Just-add-water CSS animations
