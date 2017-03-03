@@ -3,3 +3,5 @@
 
 [icomoon](https://icomoon.io/#home)  Pixel Perfect Icon Solutions  
 [Simple Line Icons](http://simplelineicons.com/)  
+
+[Magnific Popup](http://dimsemenov.com/plugins/magnific-popup/)  
